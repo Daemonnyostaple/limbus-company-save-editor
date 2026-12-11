@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daemonnyostaple.github.io/limbus-company-save-editor/sitemap.xml
